@@ -1,0 +1,306 @@
+{
+  "description": "Aura Hub G2 destek asistanı golden set. category alanı: text (düz metin belgeler), table (Excel/tablo), image (yalnızca görselde bulunan bilgi), abstention (korpus dışı; sistem yanıt vermemeli).",
+  "items": [
+    {
+      "id": "q01",
+      "question": "Sabit yeşil LED ne anlama gelir?",
+      "ground_truth": "İlk kurulumun başarıyla tamamlandığını gösterir.",
+      "relevant_docs": ["03_led_durum_gostergeleri.png"],
+      "category": "image"
+    },
+    {
+      "id": "q02",
+      "question": "Hub'ın ön panelindeki LED yanıp sönen mor renkteyse ne yapmalıyım?",
+      "ground_truth": "Firmware (ürün yazılımı) güncelleniyordur; cihazı kapatmamak gerekir.",
+      "relevant_docs": ["03_led_durum_gostergeleri.png"],
+      "category": "image"
+    },
+    {
+      "id": "q03",
+      "question": "Sabit kırmızı LED neyi gösterir?",
+      "ground_truth": "İnternet bağlantısının olmadığını gösterir.",
+      "relevant_docs": ["03_led_durum_gostergeleri.png"],
+      "category": "image"
+    },
+    {
+      "id": "q04",
+      "question": "LED yavaş yanıp sönen mavi renkteyken hub hangi moddadır?",
+      "ground_truth": "Eşleştirme (pairing) modundadır.",
+      "relevant_docs": ["03_led_durum_gostergeleri.png"],
+      "category": "image"
+    },
+    {
+      "id": "q05",
+      "question": "Yanıp sönen sarı LED ne anlama gelir ve ne önerilir?",
+      "ground_truth": "Bellek düşüktür; hub'ın yeniden başlatılması önerilir.",
+      "relevant_docs": ["03_led_durum_gostergeleri.png"],
+      "category": "image"
+    },
+    {
+      "id": "q06",
+      "question": "Hızlı yanıp sönen mavi LED neyi ifade eder?",
+      "ground_truth": "Hub'ın Wi-Fi ağına bağlanmakta olduğunu ifade eder.",
+      "relevant_docs": ["03_led_durum_gostergeleri.png"],
+      "category": "image"
+    },
+    {
+      "id": "q07",
+      "question": "E-101 hata kodu ne anlama gelir ve nasıl çözülür?",
+      "ground_truth": "Wi-Fi parolası hatalıdır. Aura Home > Ayarlar > Ağ menüsünden Wi-Fi parolasını yeniden girmek gerekir.",
+      "relevant_docs": ["04_hata_kodlari.xlsx"],
+      "category": "table"
+    },
+    {
+      "id": "q08",
+      "question": "E-205 hatası neden oluşur ve ne yapmalıyım?",
+      "ground_truth": "Hub aşırı ısınmıştır (yetersiz havalandırma veya yüksek sıcaklık). Cihazı kapatıp en az 15 dakika soğumaya bırakıp havalandırması açık, güneş almayan bir yere koymak gerekir.",
+      "relevant_docs": ["04_hata_kodlari.xlsx"],
+      "category": "table"
+    },
+    {
+      "id": "q09",
+      "question": "E-212 hangi durumda görülür?",
+      "ground_truth": "Firmware güncellemesi başarısız olduğunda; güncelleme sırasında bağlantı kesildiğinde görülür.",
+      "relevant_docs": ["04_hata_kodlari.xlsx"],
+      "category": "table"
+    },
+    {
+      "id": "q10",
+      "question": "Zigbee cihazı bulunamadığında hangi hata kodu verilir?",
+      "ground_truth": "E-301 hata kodu verilir.",
+      "relevant_docs": ["04_hata_kodlari.xlsx"],
+      "category": "table"
+    },
+    {
+      "id": "q11",
+      "question": "E-404 hatası ne anlama gelir?",
+      "ground_truth": "Bulut senkronizasyonu başarısız olmuştur; NovaHome sunucularına erişilememektedir.",
+      "relevant_docs": ["04_hata_kodlari.xlsx"],
+      "category": "table"
+    },
+    {
+      "id": "q12",
+      "question": "E-500 hatasında ne yapmalıyım?",
+      "ground_truth": "Bu bir donanım arızasıdır; destek ekibiyle iletişime geçilmelidir. Cihaz garanti kapsamında değerlendirilir.",
+      "relevant_docs": ["04_hata_kodlari.xlsx"],
+      "category": "table"
+    },
+    {
+      "id": "q13",
+      "question": "Aura Hub G2'nin boyutları nedir?",
+      "ground_truth": "110 x 110 x 32 mm'dir.",
+      "relevant_docs": ["05_teknik_ozellikler_scan.pdf"],
+      "category": "image"
+    },
+    {
+      "id": "q14",
+      "question": "Hub'ın ağırlığı ne kadardır?",
+      "ground_truth": "240 gramdır.",
+      "relevant_docs": ["05_teknik_ozellikler_scan.pdf"],
+      "category": "image"
+    },
+    {
+      "id": "q15",
+      "question": "Aura Hub G2 hangi güç girişini kullanır?",
+      "ground_truth": "5 V / 2 A USB-C (10 W) güç girişi kullanır.",
+      "relevant_docs": ["05_teknik_ozellikler_scan.pdf"],
+      "category": "image"
+    },
+    {
+      "id": "q16",
+      "question": "Hub'ın çalışma sıcaklığı aralığı nedir?",
+      "ground_truth": "0 °C ile 40 °C arasıdır.",
+      "relevant_docs": ["05_teknik_ozellikler_scan.pdf"],
+      "category": "image"
+    },
+    {
+      "id": "q17",
+      "question": "Aura Hub G2'nin işlemcisi ve belleği nedir?",
+      "ground_truth": "Çift çekirdekli 1.2 GHz işlemci, 1 GB RAM ve 8 GB dahili depolamaya sahiptir.",
+      "relevant_docs": ["05_teknik_ozellikler_scan.pdf"],
+      "category": "image"
+    },
+    {
+      "id": "q18",
+      "question": "Hub'ın çalışma nem aralığı nedir?",
+      "ground_truth": "%10 – %85 (yoğuşmasız) aralığındadır.",
+      "relevant_docs": ["05_teknik_ozellikler_scan.pdf"],
+      "category": "image"
+    },
+    {
+      "id": "q19",
+      "question": "Aura Home uygulamasını kurmak için hangi işletim sistemi sürümleri gerekir?",
+      "ground_truth": "iOS 15 ve üzeri ile Android 10 ve üzeri gerekir.",
+      "relevant_docs": ["01_aura_kurulum_kilavuzu.md", "05_teknik_ozellikler_scan.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q20",
+      "question": "Kutunun içinden neler çıkar?",
+      "ground_truth": "Aura Hub G2 cihazı, USB-C güç adaptörü, hızlı başlangıç kartı ve duvar montaj aparatı çıkar.",
+      "relevant_docs": ["01_aura_kurulum_kilavuzu.md"],
+      "category": "text"
+    },
+    {
+      "id": "q21",
+      "question": "İlk açılışta hub'ın tamamen başlaması ne kadar sürer?",
+      "ground_truth": "Yaklaşık 60 saniye sürer.",
+      "relevant_docs": ["01_aura_kurulum_kilavuzu.md"],
+      "category": "text"
+    },
+    {
+      "id": "q22",
+      "question": "Telefon hub'ı otomatik algılamazsa eşleştirme için ne yapmalıyım?",
+      "ground_truth": "Hub'ın arkasındaki Eşleştir düğmesine 3 saniye basılı tutmak gerekir.",
+      "relevant_docs": ["01_aura_kurulum_kilavuzu.md"],
+      "category": "text"
+    },
+    {
+      "id": "q23",
+      "question": "Plus aboneliğinin aylık ücreti nedir ve neler içerir?",
+      "ground_truth": "Plus aylık 79 TL'dir; en fazla 3 hub, 30 günlük olay geçmişi ve gelişmiş otomasyon özelliklerini içerir.",
+      "relevant_docs": ["02_abonelik_ve_iade_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q24",
+      "question": "Pro planı Plus'tan hangi ek özellikleri sunar?",
+      "ground_truth": "Pro aylık 149 TL'dir; sınırsız hub, 90 günlük olay geçmişi, öncelikli destek ve yapay zekâ destekli senaryolar sunar.",
+      "relevant_docs": ["02_abonelik_ve_iade_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q25",
+      "question": "Donanımı kaç gün içinde iade edebilirim?",
+      "ground_truth": "Satın alma tarihinden itibaren 30 gün içinde iade edilebilir.",
+      "relevant_docs": ["02_abonelik_ve_iade_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q26",
+      "question": "Aura Hub G2'nin garanti süresi ne kadardır ve neyi kapsamaz?",
+      "ground_truth": "24 ay üretim hatalarına karşı garantilidir; kullanıcı kaynaklı fiziksel hasar, sıvı teması ve yetkisiz onarımları kapsamaz.",
+      "relevant_docs": ["02_abonelik_ve_iade_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q27",
+      "question": "Aboneliğimi iptal edersem ne olur?",
+      "ground_truth": "İptal, mevcut fatura döneminin sonunda yürürlüğe girer; dönem sonuna kadar mevcut plan kullanılır, ardından hesap otomatik olarak Ücretsiz plana geçer.",
+      "relevant_docs": ["02_abonelik_ve_iade_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q28",
+      "question": "Bir hub'a aynı anda en fazla kaç cihaz bağlanabilir?",
+      "ground_truth": "En fazla 64 cihaz bağlanabilir.",
+      "relevant_docs": ["06_detayli_kullanici_kilavuzu.pdf", "05_teknik_ozellikler_scan.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q29",
+      "question": "Yapay zekâ senaryoları hangi abonelik planında bulunur?",
+      "ground_truth": "Yalnızca Pro planında bulunur; Ücretsiz ve Plus planlarında yoktur.",
+      "relevant_docs": ["06_detayli_kullanici_kilavuzu.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q30",
+      "question": "Aile paylaşımında Misafir (Guest) rolünün yetkileri nedir?",
+      "ground_truth": "Sınırlı ve süreli erişim; yalnızca izin verilen cihazları kullanabilir.",
+      "relevant_docs": ["06_detayli_kullanici_kilavuzu.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q31",
+      "question": "Termostat için önerilen bağlantı protokolü nedir?",
+      "ground_truth": "Thread protokolü önerilir.",
+      "relevant_docs": ["06_detayli_kullanici_kilavuzu.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q32",
+      "question": "Hub'ı fabrika ayarlarına nasıl döndürürüm?",
+      "ground_truth": "Cihazın arkasındaki sıfırlama düğmesine 10 saniye basılı tutmak gerekir; bu işlem tüm eşleştirmeleri, senaryoları ve yerel ayarları siler ve geri alınamaz.",
+      "relevant_docs": ["06_detayli_kullanici_kilavuzu.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q33",
+      "question": "İnternet bağlantısı yokken hub çalışır mı?",
+      "ground_truth": "Kısmen çalışır: yerel otomasyonlar internet olmadan da çalışır, ancak uzaktan erişim, yapay zekâ senaryoları, bulut yedekleme ve olay geçmişi senkronizasyonu gibi bulut özellikleri yalnızca internet varken kullanılabilir.",
+      "relevant_docs": ["07_sorun_giderme_sss.pdf", "06_detayli_kullanici_kilavuzu.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q34",
+      "question": "Cihaz sık sık bağlantısını kaybediyorsa ne yapmalıyım?",
+      "ground_truth": "Genellikle menzil veya parazit kaynaklıdır; kalın duvar/metal yüzeyleri azaltın, prize takılı Zigbee cihazları tekrarlayıcı görevi görür, ayrıca 64 cihaz sınırına yaklaşıldığında kararlılık düşebilir.",
+      "relevant_docs": ["07_sorun_giderme_sss.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q35",
+      "question": "Zaman tabanlı otomasyon yanlış saatte çalışıyorsa sebebi ne olabilir?",
+      "ground_truth": "Genellikle yanlış saat dilimi ayarından kaynaklanır; Ayarlar menüsünden doğru saat diliminin seçili olduğundan emin olun.",
+      "relevant_docs": ["07_sorun_giderme_sss.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q36",
+      "question": "Parolamı unuttuğumda ne yapmalıyım?",
+      "ground_truth": "Giriş ekranındaki 'Parolamı unuttum' bağlantısıyla kayıtlı e-posta adresine sıfırlama bağlantısı gönderebilirsiniz.",
+      "relevant_docs": ["07_sorun_giderme_sss.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q37",
+      "question": "Silme talebinden sonra kalan veriler ne kadar sürede silinir?",
+      "ground_truth": "Talep tarihinden itibaren 30 gün içinde kalıcı olarak silinir.",
+      "relevant_docs": ["08_gizlilik_ve_veri_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q38",
+      "question": "NovaHome sistem ve güvenlik günlüklerini ne kadar süre saklar?",
+      "ground_truth": "En fazla 12 ay saklar.",
+      "relevant_docs": ["08_gizlilik_ve_veri_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q39",
+      "question": "Hizmetler kaç yaşından küçük bireylere yöneliktir?",
+      "ground_truth": "Hizmetler 16 yaşından küçük bireylere yönelik değildir ve bu yaşın altındakilerden bilerek veri toplanmaz.",
+      "relevant_docs": ["08_gizlilik_ve_veri_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q40",
+      "question": "Konum verisi hangi durumda toplanır?",
+      "ground_truth": "Yalnızca konum tabanlı (geofence) otomasyonları etkinleştirdiğinizde ve cihazda ilgili izni verdiğinizde toplanır; izin istediğiniz zaman geri çekilebilir.",
+      "relevant_docs": ["08_gizlilik_ve_veri_politikasi.pdf"],
+      "category": "text"
+    },
+    {
+      "id": "q41",
+      "question": "Aura Hub G2 ile çamaşır makinemi doğrudan Wi-Fi üzerinden yıkama programına bağlayabilir miyim?",
+      "ground_truth": "Bu bilgi korpusta yoktur; sistem yanıt vermekten kaçınmalıdır.",
+      "relevant_docs": [],
+      "category": "abstention"
+    },
+    {
+      "id": "q42",
+      "question": "NovaHome'un 2025 yılı toplam cirosu ne kadardı?",
+      "ground_truth": "Bu bilgi korpusta yoktur; sistem yanıt vermekten kaçınmalıdır.",
+      "relevant_docs": [],
+      "category": "abstention"
+    },
+    {
+      "id": "q43",
+      "question": "Aura Hub G3 modelinin çıkış tarihi nedir?",
+      "ground_truth": "Bu bilgi korpusta yoktur; sistem yanıt vermekten kaçınmalıdır.",
+      "relevant_docs": [],
+      "category": "abstention"
+    }
+  ]
+}
